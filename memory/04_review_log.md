@@ -113,3 +113,14 @@
 - Validation boundary: PASS: artifacts/evidence/test-results/story-research-flow.json -> exit_code=0 (80 tests); installed skill validator passed; independent editorial workflow review found no P0/P1.
 - Next action: Compare original text trials privately and validate shortlisted films against their own audience cohorts after owner approval.
 - PLAN reconciliation: `not_applicable`
+
+<!-- memory_record_projection:review-log:e99e5d22ea293dde89cdcbab7df67f02577e3091dc4dd819a7b5e89817923d51 -->
+### Canonical memory checkpoint — 01a216b1-a0fe-70a1-9ded-ce533cb6ca9f
+
+- Writer: `governance_tools.memory_record`
+- Record identity: `e99e5d22ea293dde89cdcbab7df67f02577e3091dc4dd819a7b5e89817923d51`
+- Commit binding: `5b0202abee09909f9509b369bddf73e6c3afb12e` (bound)
+- Record: 2026-12-01 Asia/Taipei，Owner 授權「可以，傳一支到 CluePause 設為私人」。一次上傳一支新同片聲音合輯，Studio 儲存為私人，原版保留。本機製片入口和工作樹聲音設計章節已交叉核對。獨立文件複核後保留決定性道具聲前的配樂留白；獨立成片複核確認編號與繁中字幕可讀，對白的手機實際聽感待 Owner。
+- Validation boundary: 合輯 SHA256 8da87c963472e835d8351faeda4ab84746cb31197b32d426e66031894176de4c；三段各 860 幀與來源逐幀一致，90 秒完整解碼、最大整體響度差 0.2 LU。工具未能實際聽辨。Studio 的影片識別碼、私人連結及逐片原始證據留本機。
+- Next action: Owner 用手機外放選擇偏好的編號，並描述一個關鍵時間點。
+- PLAN reconciliation: `not_applicable`
