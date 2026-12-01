@@ -36,3 +36,14 @@
 - Validation boundary: 舊版對照：33.23 秒敲門與伸手同時，37.44 秒父親許第三願。本機修訂的聲音及前後對照見 D:/story2video/artifacts/classic-story-benchmark/CB2-monkeys-paw/v2/owner-feedback.md 與同目錄 audio/audio-qa.json；對新版的 Owner 重看、完整影音盲看與市場反應均待驗。這筆 commit 指向 Owner 回饋的舊版交付紀錄。
 - Next action: 以實際新版試看母親認出門外聲音的一刻，收 Owner 反應。
 - PLAN reconciliation: `not_applicable`
+
+<!-- memory_record_projection:review-log:321f84f7092d8d17ca16e457ea8d1a063228eccee2e3efac1c729bf2f30aa4dd -->
+### Canonical memory checkpoint — 2026-12-01-CB2-v3-style
+
+- Writer: `governance_tools.memory_record`
+- Record identity: `321f84f7092d8d17ca16e457ea8d1a063228eccee2e3efac1c729bf2f30aa4dd`
+- Commit binding: `5a9f28850aafdf3ecb105ec8b24a92e062c7a6d8` (bound)
+- Record: 《猴爪》門前草圖版已私人存檔。Owner 指出風格偏離；返修用本集原寫實劇照對照父母、服裝、門與光線。寫實版已私人儲存並傳連結，HD、英繁字幕與標題說明、合成內容揭露及非兒童受眾均經 Studio 重開核對。Flow 0 點。
+- Validation boundary: 影像：寫實母片 10883e03316c921f410cc728f574bc89c47aca7f36b99c74411e2502c7e81ec3，50.8 秒。FFmpeg 完整解碼兩個版本；1,524 幀精確定時，1,026 幀逐幀對應 V2，2,383 個 AAC 封包及 17+17 條字幕一致。已看成片抽格、兩端接鏡及門逐漸開啟的抽格，手腕仍有輕微跳位。Studio 計時抵達 0:51 / 0:51。uv sync --locked 及 uv run --locked pytest 通過 80 項（Git for Windows sh 在 PATH）；Node 22.16.0 npm ci 與 npm run typecheck 通過。
+- Next action: 等待 Owner 對母親認出兒子及空街段落的首次觀感。
+- PLAN reconciliation: `not_applicable`
