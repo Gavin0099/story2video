@@ -8,4 +8,4 @@
 
 - Update this file when task state changes.
 
-- 《猴爪》44.8 秒英文有聲圖片版已交付 CluePause 私人試看，HD 與英／繁中字幕已核對，Flow 0 點。等待 Owner 首看反應。 <!-- memory_record_projection:active-task-summary:a092652409fe250a23b102cf5f49e4730b04470cf901600c842720eacdd6ff28 -->
+- 《猴爪》50.8 秒重剪完整版已交付 CluePause 私人 YouTube 試看，HD 及雙語手動字幕已核對。 <!-- memory_record_projection:active-task-summary:f0e6439d2baceb56ca2757d48be08cee15e6b4716611ca40773dd4e4f81f257c -->

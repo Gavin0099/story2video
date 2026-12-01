@@ -25,3 +25,14 @@
 - Validation boundary: 兩個 44.80 秒的 1080×1920 版本皆從頭至尾解碼成功，英文母片與同版英／繁中 SRT 各 15 段一致，另抽查 9 個時間點。重開 Studio 核對同片為私人、高畫質處理完成、兩個字幕及繁中標題說明已發布。製片與授權證據見 experiments/cluepause/classic-story-benchmark/cb2-private-review-20261201.md。
 - Next action: 等待 Owner 觀看這支私人試片並回饋具體時間點，再判斷是否需改編、重剪或升級鏡頭。
 - PLAN reconciliation: `not_applicable`
+
+<!-- memory_record_projection:review-log:549814ef1fdd3c693c6975f2273684a29d0c8a2075af9836f0c930ca95676811 -->
+### Canonical memory checkpoint — 2026-12-01-CB2-owner-recut
+
+- Writer: `governance_tools.memory_record`
+- Record identity: `549814ef1fdd3c693c6975f2273684a29d0c8a2075af9836f0c930ca95676811`
+- Commit binding: `5c3c85cff903ffb42c75de39d233c4e1382fb3b4` (bound)
+- Record: Owner 對本筆 commit 所記錄的私人舊版回饋「還是不太順 尤其是兒子回來那邊根本沒感覺」。舊版第一次門響就看到母親伸手，接著她說明門閂高度，父親緊接許第三願。返修在本機重剪：用餐桌敲擊及同一個兒子的母親呼喚建立辨識，再從門板切母親、門閂、父親與空街。繁中父親認屍的台詞同步釐清。
+- Validation boundary: 舊版對照：33.23 秒敲門與伸手同時，37.44 秒父親許第三願。本機修訂的聲音及前後對照見 D:/story2video/artifacts/classic-story-benchmark/CB2-monkeys-paw/v2/owner-feedback.md 與同目錄 audio/audio-qa.json；對新版的 Owner 重看、完整影音盲看與市場反應均待驗。這筆 commit 指向 Owner 回饋的舊版交付紀錄。
+- Next action: 以實際新版試看母親認出門外聲音的一刻，收 Owner 反應。
+- PLAN reconciliation: `not_applicable`
