@@ -8,4 +8,4 @@
 
 - Update this file when task state changes.
 
-- WhyNest Lab 首批十篇雙語科普稿通過內容審查與本機驗收，可交 GitHub PR 看稿。 <!-- memory_record_projection:active-task-summary:0f12226d90a52eee60a982d08904846cded53337044aade9455aa3d042c30bb5 -->
+- 《猴爪》44.8 秒英文有聲圖片版已交付 CluePause 私人試看，HD 與英／繁中字幕已核對，Flow 0 點。等待 Owner 首看反應。 <!-- memory_record_projection:active-task-summary:a092652409fe250a23b102cf5f49e4730b04470cf901600c842720eacdd6ff28 -->
