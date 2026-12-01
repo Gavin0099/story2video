@@ -47,3 +47,14 @@
 - Validation boundary: 影像：寫實母片 10883e03316c921f410cc728f574bc89c47aca7f36b99c74411e2502c7e81ec3，50.8 秒。FFmpeg 完整解碼兩個版本；1,524 幀精確定時，1,026 幀逐幀對應 V2，2,383 個 AAC 封包及 17+17 條字幕一致。已看成片抽格、兩端接鏡及門逐漸開啟的抽格，手腕仍有輕微跳位。Studio 計時抵達 0:51 / 0:51。uv sync --locked 及 uv run --locked pytest 通過 80 項（Git for Windows sh 在 PATH）；Node 22.16.0 npm ci 與 npm run typecheck 通過。
 - Next action: 等待 Owner 對母親認出兒子及空街段落的首次觀感。
 - PLAN reconciliation: `not_applicable`
+
+<!-- memory_record_projection:review-log:efb9b364d93f052f6441fa4fc1aa8eefa770647b482aa7bf2cb5dd67b8726e87 -->
+### Canonical memory checkpoint — 2026-12-02-CB2-Flow
+
+- Writer: `governance_tools.memory_record`
+- Record identity: `efb9b364d93f052f6441fa4fc1aa8eefa770647b482aa7bf2cb5dd67b8726e87`
+- Commit binding: `724f46759a16f967feb038a34196ec42658809ef` (bound)
+- Record: 依 Owner 指定於台北 00:01 後完成《猴爪》三鏡 Flow 重剪並交付 CluePause 私人影片。生成 4 次各 10 點，棄用雙門穿幫的第一個開門鏡，第二次補拍採用，總實扣 40／60 點。
+- Validation boundary: Studio 重開核對私人、HD、合成內容揭露、非兒童與英繁手動字幕各 17 條。以每秒四格檢視來源及成片接點。母片 8cc7ef8966d554cc064b8b1a565a8ac1b1695a0c945e4a59ff3762022ffea523，50.8 秒，1524 幀、完整解碼、AAC 位元及封包時序一致。Flow 餘額 970→930。uv pytest 80 passed，Node 22.16.0 npm ci 和 typecheck 通過。
+- Next action: 以 Owner 的首次手機看片回饋判斷動態鏡頭是否改善情緒與連戲。
+- PLAN reconciliation: `not_applicable`
