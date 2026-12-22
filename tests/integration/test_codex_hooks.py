@@ -36,12 +36,23 @@ def config():
 
     def without_launchers(value):
         result = copy.deepcopy(value)
+        for event, target in (
+            ("SessionStart", "runtime_hooks/adapters/codex/session_start.py"),
+            ("Stop", "governance_tools/session_closeout_entry.py"),
+        ):
+            group, = result["hooks"].pop(event)
+            lifecycle, = group["hooks"]
+            assert lifecycle["type"] == "command"
+            assert lifecycle["timeout"] == 30
+            assert target in lifecycle["command"]
+            encoded = lifecycle["commandWindows"].split()[-1]
+            script = base64.b64decode(encoded, validate=True).decode("utf-16le")
+            assert target in script.replace("\\", "/")
         hook = result["hooks"]["UserPromptSubmit"][0]["hooks"][0]
         del hook["command"], hook["commandWindows"]
         return result
 
-    # Snapshot of 9771f762's non-launcher configuration: no other hook entries.
-    # This also checks the rest of UserPromptSubmit, including timeout 15.
+    # Keep the original prompt contract and reject any extra events.
     unchanged = {
         "hooks": {"UserPromptSubmit": [{"hooks": [{"type": "command", "timeout": 15}]}]}
     }
