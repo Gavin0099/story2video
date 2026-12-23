@@ -3,14 +3,14 @@
   "receipt_type": "ai_governance_update",
   "tool": "f7_full_update",
   "tool_mode": "apply",
-  "repo_root": "D:\\story2video-s0b-20261208-135030\\consumer-fetch",
-  "framework_root": "D:\\story2video-s0b-20261208-135030\\consumer-fetch\\additional\\ai-governance-framework",
-  "framework_before": "b8a16828481e6b537c474d4e2e4be4d3e047e3e8",
-  "framework_after": "f3cb63466ed6b67ce6680a67c6fae226ed0c6b08",
-  "lock_adopted_commit": "f3cb63466ed6b67ce6680a67c6fae226ed0c6b08",
+  "repo_root": "D:\\story2video",
+  "framework_root": "D:\\story2video\\additional\\ai-governance-framework",
+  "framework_before": "f3cb63466ed6b67ce6680a67c6fae226ed0c6b08",
+  "framework_after": "75603fa2336294c15b15e65a0b315cd85646b5db",
+  "lock_adopted_commit": "75603fa2336294c15b15e65a0b315cd85646b5db",
   "lock_matches_checkout": true,
   "update_status": "partially_updated",
-  "generated_at_utc": "2026-12-08T05:55:17Z",
+  "generated_at_utc": "2026-12-23T16:03:02Z",
   "claim_boundary": [
     "receipt is review evidence, not proof",
     "no fetch truth is implied unless explicitly recorded",
@@ -24,15 +24,12 @@
     "release readiness"
   ],
   "remote_evidence": {
-    "target_ref": "origin/f3cb63466ed6b67ce6680a67c6fae226ed0c6b08",
+    "target_ref": "origin/main",
     "fetch_remote": "origin",
-    "fetch_ref": "f3cb63466ed6b67ce6680a67c6fae226ed0c6b08",
+    "fetch_ref": "main",
     "target_source": "fresh_remote_fetch_head",
     "target_fresh_upstream_verified": true,
     "target_claim_boundary": "fresh upstream target verified; already_current/updated claims are allowed",
-    "target_head": "f3cb63466ed6b67ce6680a67c6fae226ed0c6b08"
-  },
-  "warnings": [
-    "Codex lifecycle configured; host trust and execution are separate."
-  ]
+    "target_head": "75603fa2336294c15b15e65a0b315cd85646b5db"
+  }
 }
