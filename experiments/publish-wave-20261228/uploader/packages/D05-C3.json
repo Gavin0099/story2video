@@ -1,0 +1,25 @@
+{
+  "episode_id": "D05-C3",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Did She Leave After Touching the Mirror? #Shorts",
+  "title_zh_Hant": "碰了鏡子之後，她為什麼立刻離開？ #Shorts",
+  "description_en": "A traveler touches a mirror and suddenly leaves. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "旅客碰了鏡子後突然離開。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d05-20261226\\yt-upload\\cluepause-D05-C3-zero-gap-mirror.mp4",
+  "sha256": "a2d314cc232cc8c45d2245348d48d636fbf5d0cd694f286b3fca93d992c9cd2e",
+  "subtitle_files": {
+    "en": {
+      "sha256": "bf33f91f8e2dc781f819428b56b6ada36593161af70ac311d5896e5f19003dd0",
+      "path": "D:\\story2video\\artifacts\\d05-20261226\\cluepause\\D05-C3-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "b4f5c651dc2e29bc7e54d97c1af75f5aa3803aaf64a901514346b7c54291b7cb",
+      "path": "D:\\story2video\\artifacts\\d05-20261226\\cluepause\\D05-C3-zh.srt"
+    }
+  }
+}

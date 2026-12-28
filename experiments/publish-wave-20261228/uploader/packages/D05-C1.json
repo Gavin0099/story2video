@@ -1,0 +1,25 @@
+{
+  "episode_id": "D05-C1",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "A Frozen Cup Exposes a Blackout Mystery #Shorts",
+  "title_zh_Hant": "一杯結冰的水，拆穿停電謊言？ #Shorts",
+  "description_en": "A frozen cup makes an investigator question a blackout claim. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "一杯冰讓調查員質疑停電說法。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d05-20261226\\yt-upload\\cluepause-D05-C1-coin-on-ice.mp4",
+  "sha256": "2607498e81146f66140844499c976fff75e00facba38a44e2e137812df597cf8",
+  "subtitle_files": {
+    "en": {
+      "sha256": "ffc549fa3039c2c75fbd9b8b4420e6c9c95a15245248f19ce19150ade7709800",
+      "path": "D:\\story2video\\artifacts\\d05-20261226\\cluepause\\D05-C1-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "ded4279b547ba6d22dfb8d871452ee9d2b30a2097b83645cd7f33c44f9bba04c",
+      "path": "D:\\story2video\\artifacts\\d05-20261226\\cluepause\\D05-C1-zh.srt"
+    }
+  }
+}

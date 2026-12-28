@@ -1,0 +1,25 @@
+{
+  "episode_id": "D04-C3",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Does the Elevator Open on Floor Three Every Night? #Shorts",
+  "title_zh_Hant": "電梯為什麼每晚都自己停在三樓？ #Shorts",
+  "description_en": "An elevator opens on an empty floor every night. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "電梯每晚都在空無一人的樓層開門。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d04-20261226\\yt-upload\\cluepause-D04-C3-floor3-elevator.mp4",
+  "sha256": "c2afd1accc53f4d80ba1d118412c94c841b1ed7698eec2ed87e260f9e4207c8f",
+  "subtitle_files": {
+    "en": {
+      "sha256": "967b23b01615d8fd9d21d1f461d3d620b3da1c490de10f5e989bc3f0809afe20",
+      "path": "D:\\story2video\\artifacts\\d04-20261226\\cluepause\\D04-C3-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "4047de38a2a83c2092968e689093ea6faef87d0d7e4f13aedf3ff77113d5f440",
+      "path": "D:\\story2video\\artifacts\\d04-20261226\\cluepause\\D04-C3-zh.srt"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "episode_id": "D06-C2",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "A Stone Sinks. Why Does the Water Level Fall? #Shorts",
+  "title_zh_Hant": "石頭沉下去，水位為什麼反而下降？ #Shorts",
+  "description_en": "A stone leaves a boat and the water level falls. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "石頭離開船後，水位竟然下降。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d06-20261226\\yt-upload\\cluepause-D06-C2-sinking-pebble.mp4",
+  "sha256": "e9e48e6b0355bc6a22b7da254687d35e46b7e27e0b13b1ccdca271b09e32449d",
+  "subtitle_files": {
+    "en": {
+      "sha256": "349d844e3082b17e33da28fca1868b0dca255c0a71bb52ab6e654d8a310d62e5",
+      "path": "D:\\story2video\\artifacts\\d06-20261226\\cluepause\\D06-C2-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "ed65dbec5f754935b32d1fb2e377881c348c7813b66074f0790801c9d5a520cf",
+      "path": "D:\\story2video\\artifacts\\d06-20261226\\cluepause\\D06-C2-zh.srt"
+    }
+  }
+}

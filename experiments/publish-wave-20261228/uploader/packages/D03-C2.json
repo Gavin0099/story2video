@@ -1,0 +1,25 @@
+{
+  "episode_id": "D03-C2",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "A Page Turned in a Closed Room. How? #Shorts",
+  "title_zh_Hant": "密閉房間裡，書頁為什麼自己翻動？ #Shorts",
+  "description_en": "A page turns in a sealed room. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "密閉的房間裡，書頁竟然翻動。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d03-20261226\\yt-upload\\cluepause-D03-C2-page-turn.mp4",
+  "sha256": "9c2d923e5514f43ca0a17fdd01e69a12d3b48d8e8689fc672c4d835626400456",
+  "subtitle_files": {
+    "en": {
+      "sha256": "5dc204c7a06d0dbfa445bc666acbaa45b499911340f0fbb9049550a8f615f1b3",
+      "path": "D:\\story2video\\artifacts\\d03-20261226\\cluepause\\D03-C2-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "d08eecfa24ebcd698c2b0061e50b17688100ac8b615d2af8c633fc686b9bb471",
+      "path": "D:\\story2video\\artifacts\\d03-20261226\\cluepause\\D03-C2-zh.srt"
+    }
+  }
+}

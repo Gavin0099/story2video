@@ -1,0 +1,32 @@
+[
+  {
+    "episode_id": "D03-W1",
+    "status": "uploaded_private",
+    "video_id": "2oaMcWBofY8",
+    "channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+    "visibility": "private",
+    "uploaded_file_sha256": "b1f1db2ee656be2a43f6d4dadef1d878fb0a61f7b0e890b75a38e5ea37748ca2",
+    "source_file_sha256": "bc10d574fd29d4eb73bfa988dd36e9120103698656093159302ac110706f7d74",
+    "verified_at": "2026-12-28T16:29:30+08:00"
+  },
+  {
+    "episode_id": "D03-W2",
+    "status": "uploaded_private",
+    "video_id": "wuJyCKzGnVY",
+    "channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+    "visibility": "private",
+    "uploaded_file_sha256": "50a319f1824306e8fe93202610d077caa28899a6c00ebccec77e904f5bf7694f",
+    "source_file_sha256": "126a2dc05d3b8e191f80799cb93896336a6141f33c475308cf3d782509af7793",
+    "verified_at": "2026-12-28T16:39:24+08:00"
+  },
+  {
+    "episode_id": "D03-W3",
+    "status": "uploaded_private",
+    "video_id": "pkDdmWgKUiQ",
+    "channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+    "visibility": "private",
+    "uploaded_file_sha256": "2e343634db13d8e741c4786b11855ac4388875b0106853bf12d6daa584245f3c",
+    "source_file_sha256": "6a72921526faa7723d19870f57e339abce5e57da5bb383aa9b2c540f44781a08",
+    "verified_at": "2026-12-28T16:39:24+08:00"
+  }
+]

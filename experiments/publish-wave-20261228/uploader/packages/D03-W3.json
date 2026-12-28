@@ -1,0 +1,25 @@
+{
+  "episode_id": "D03-W3",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Do You See Lightning Before You Hear Thunder? #Shorts",
+  "title_zh_Hant": "為什麼先看到閃電，才聽到雷聲？ #Shorts",
+  "description_en": "A flash tears across the sky. Then, seconds later, thunder. Why the delay? Lightning heats the air around its channel extremely fast. The air expands violently and launches a shock wave.\n\nWhy Do You See Lightning Before You Hear Thunder? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "閃電劃破天空，幾秒後雷聲才傳來。為什麼會有延遲？閃電讓通道周圍的空氣急速升溫；空氣猛烈膨脹，產生震波。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d03-20261226\\yt-upload\\whynest-D03-W3-lightning-thunder.mp4",
+  "sha256": "6a72921526faa7723d19870f57e339abce5e57da5bb383aa9b2c540f44781a08",
+  "subtitle_files": {
+    "en": {
+      "sha256": "fa9d8106a6a31f1a95e7a40dc459e0d44c4e656dd536e664e607111f7c7417a8",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D03-W3-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "a5839d3ded7a9c1c8322baa5fd7884c1f1b9681da81feb48e3b75a68c66e1e92",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D03-W3-zh.srt"
+    }
+  }
+}

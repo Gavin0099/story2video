@@ -1,0 +1,25 @@
+{
+  "episode_id": "D06-W2",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Are Soap Bubbles Rainbow Colored? #Shorts",
+  "title_zh_Hant": "肥皂泡泡為什麼有彩虹色？ #Shorts",
+  "description_en": "Why are soap bubbles rainbow colored? A clear soap film can shimmer with shifting bands of color, even under white light.\n\nWhy Are Soap Bubbles Rainbow Colored? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "肥皂泡泡為什麼有彩虹色？透明的肥皂薄膜，在白光下也會閃現流動的色帶。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d06-20261226\\yt-upload\\whynest-D06-W2-soap-bubbles.mp4",
+  "sha256": "a5c740567390a475f428390fbb947b197fc9759840245fa5faaf10b69bcf759d",
+  "subtitle_files": {
+    "en": {
+      "sha256": "d2e3164a882e883ac367eaebb257f67114a3fa1ca04c2dde0c6f07e9b6759a77",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D06-W2-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "d10aab752f3037c426bf72a3f5e3a4e13a5f81aa1ea3059c0d391964fd66a79b",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D06-W2-zh.srt"
+    }
+  }
+}

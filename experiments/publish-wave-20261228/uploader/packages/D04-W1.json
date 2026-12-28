@@ -1,0 +1,25 @@
+{
+  "episode_id": "D04-W1",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Do Fingers Wrinkle in Water? #Shorts",
+  "title_zh_Hant": "為什麼手指泡水會起皺？ #Shorts",
+  "description_en": "Why do wet fingers wrinkle? It is not simply your skin soaking up water like a sponge. Your nervous system is involved.\n\nWhy Do Fingers Wrinkle in Water? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "為什麼手指泡水會起皺？這不只是皮膚像海綿一樣吸水；你的神經系統也參與其中。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d04-20261226\\yt-upload\\whynest-D04-W1-wrinkled-fingers.mp4",
+  "sha256": "fb72762a297f92c25d543010af4b0ac7d129ed030dd4cc9ac8af6dc74563a29b",
+  "subtitle_files": {
+    "en": {
+      "sha256": "da8186564c13fc922c52a4536a9ec63d82224df4f48d89e660ae8a4aeeded3ad",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D04-W1-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "e54b7d852459339bd476f49d7d093aa3de89e5217c5afec1be6aed832e33abd2",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D04-W1-zh.srt"
+    }
+  }
+}

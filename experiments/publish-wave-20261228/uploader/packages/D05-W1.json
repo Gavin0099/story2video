@@ -1,0 +1,25 @@
+{
+  "episode_id": "D05-W1",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Do Onions Make You Cry? #Shorts",
+  "title_zh_Hant": "為什麼切洋蔥會流淚？ #Shorts",
+  "description_en": "Why do onions make you cry? When your knife breaks onion cells, a hidden chemical defense switches on.\n\nWhy Do Onions Make You Cry? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "為什麼切洋蔥會讓你流淚？刀子切破洋蔥細胞時，隱藏的化學防禦就啟動了。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d05-20261226\\yt-upload\\whynest-D05-W1-onions-cry.mp4",
+  "sha256": "b7f2e23fd8c64cffed40e777415bcb146d6f2ee2abda0663a9d1c7b35605550a",
+  "subtitle_files": {
+    "en": {
+      "sha256": "29682eedc66f0069b76b709e04b92c89a5dd755da3bc79ac5c43ef160720ce1e",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D05-W1-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "2f37cc0771884e33b0ea522afb44618d594eced57b6bd7ec4f52174c78c8161a",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D05-W1-zh.srt"
+    }
+  }
+}

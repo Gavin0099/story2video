@@ -1,0 +1,25 @@
+{
+  "episode_id": "D04-C2",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "The Staircase Has Five Steps and Six Rises. Why? #Shorts",
+  "title_zh_Hant": "五階樓梯，為什麼有六個升階？ #Shorts",
+  "description_en": "Five steps, but six equal rises. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "五階踏板，卻有六段高度。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d04-20261226\\yt-upload\\cluepause-D04-C2-missing-step.mp4",
+  "sha256": "5af67340696a49598bbe039d165a687c9ee66df50c60c0d32665fce14a470441",
+  "subtitle_files": {
+    "en": {
+      "sha256": "1ddd3ac0e4f3e2f7d724670804eb61c04efa798a1f2f8fabe67de87361814154",
+      "path": "D:\\story2video\\artifacts\\d04-20261226\\cluepause\\D04-C2-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "d3453089aa3a135d27a055e3f5d14b05316ff1f1f9bf8b7b4ffacd33f69e2b77",
+      "path": "D:\\story2video\\artifacts\\d04-20261226\\cluepause\\D04-C2-zh.srt"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "episode_id": "D05-W2",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Does Honey Last So Long? #Shorts",
+  "title_zh_Hant": "蜂蜜為什麼可以放這麼久？ #Shorts",
+  "description_en": "Why can honey last so long? A sealed jar of ripe honey is a surprisingly difficult place for most microbes to grow.\n\nWhy Does Honey Last So Long? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "為什麼蜂蜜可以保存這麼久？密封的成熟蜂蜜，對多數微生物來說是個很難生長的環境。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d05-20261226\\yt-upload\\whynest-D05-W2-honey-never-spoils.mp4",
+  "sha256": "3e91e4c3e62a90de821c1d8f6ebd9f7d4c51cdb1bf11f343d19eb382e1bb20f8",
+  "subtitle_files": {
+    "en": {
+      "sha256": "79fd1ec84f5cc1cf5ed8b9387e4a445b2af4fb320e125475ccc8b798f262ed05",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D05-W2-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "6c2b2f8cf4dbe12f70f36dc010ad208647bfbbc9264bc325cc7a6e6516ad74e9",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D05-W2-zh.srt"
+    }
+  }
+}

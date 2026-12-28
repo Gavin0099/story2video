@@ -1,0 +1,25 @@
+{
+  "episode_id": "D06-C3",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Two Cars in the Rain. Which Story Does Not Add Up? #Shorts",
+  "title_zh_Hant": "雨夜裡的兩台車，誰的說法對不上？ #Shorts",
+  "description_en": "Two cars sit in the same rain, but something seems off. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "兩台車淋著同一場雨，卻有不尋常之處。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d06-20261226\\yt-upload\\cluepause-D06-C3-midnight-cars.mp4",
+  "sha256": "a9205da04f3840001a043a43b5854726dee44a8c1028891562f78172fc9f1348",
+  "subtitle_files": {
+    "en": {
+      "sha256": "822c5f087d590d6012e20f42e983b7a52139eb4bd09308b50d822e775fe44c97",
+      "path": "D:\\story2video\\artifacts\\d06-20261226\\cluepause\\D06-C3-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "090d290c5e74f5aaca6f3c0ce09abb4e37a653d1fadb793714d4d0f652d7862c",
+      "path": "D:\\story2video\\artifacts\\d06-20261226\\cluepause\\D06-C3-zh.srt"
+    }
+  }
+}

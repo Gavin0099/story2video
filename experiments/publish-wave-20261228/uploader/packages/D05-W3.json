@@ -1,0 +1,25 @@
+{
+  "episode_id": "D05-W3",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "How Do Cats Land on Their Feet? #Shorts",
+  "title_zh_Hant": "貓咪跌落時怎麼把腳轉朝下？ #Shorts",
+  "description_en": "How can a falling cat turn feet-down? Its inner ear senses the change in orientation, helping trigger a righting reflex.\n\nHow Do Cats Land on Their Feet? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "貓咪跌落時，怎麼把腳轉朝下？內耳感知身體方向的改變，幫助啟動翻正反射。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d05-20261226\\yt-upload\\whynest-D05-W3-cats-land-feet.mp4",
+  "sha256": "275d7181584683efc3ab5d4513cc717e568409956202fc7ea6633828a6b662d7",
+  "subtitle_files": {
+    "en": {
+      "sha256": "cf6f0c3a0f485278e6762966e2fadbed91789bb2ae0a255bb4d64a23621209b1",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D05-W3-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "87dce57aaf3d9003537bf939811341b431b5887c3c29e502a849e51b77abded5",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D05-W3-zh.srt"
+    }
+  }
+}

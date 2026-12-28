@@ -1,0 +1,25 @@
+{
+  "episode_id": "D06-C1",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "The Cabin Window That Made a Detective Suspicious #Shorts",
+  "title_zh_Hant": "木屋窗上的圓，為什麼讓偵探起疑？ #Shorts",
+  "description_en": "A witness makes a claim about a cabin window. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "目擊者對木屋窗戶的說法引起懷疑。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d06-20261226\\yt-upload\\cluepause-D06-C1-cabin-window.mp4",
+  "sha256": "295e7653f1c67dc173b19a2ac8d9662bf42daed88d482dac14f856b4deea1e37",
+  "subtitle_files": {
+    "en": {
+      "sha256": "dab6dcfbd91b8896feb3c0d0b9e0774bb239980f2ce7fc5ff129842ed7336d70",
+      "path": "D:\\story2video\\artifacts\\d06-20261226\\cluepause\\D06-C1-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "a7d08cadf8bc04af7773ecc1d475d9b443af1ea36b06637c8400c7cc43427f7a",
+      "path": "D:\\story2video\\artifacts\\d06-20261226\\cluepause\\D06-C1-zh.srt"
+    }
+  }
+}

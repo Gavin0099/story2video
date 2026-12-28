@@ -1,0 +1,25 @@
+{
+  "episode_id": "D03-C1",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Footprints Pointed In. How Did the Parcel Leave? #Shorts",
+  "title_zh_Hant": "腳印全朝屋內，包裹是怎麼不見的？ #Shorts",
+  "description_en": "Wet footprints point into the room, yet a parcel is gone. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "潮濕腳印朝向室內，包裹卻消失了。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d03-20261226\\yt-upload\\cluepause-D03-C1-footprints.mp4",
+  "sha256": "73a38eeec9677d9023c116f2fe38875b3c2fdfb6304a2b6708229fdfe9a4dc4b",
+  "subtitle_files": {
+    "en": {
+      "sha256": "e759a2fba31d9a1c2ab01e39ca22addabf2d70ee06bf858909f0c1e02cfba56d",
+      "path": "D:\\story2video\\artifacts\\d03-20261226\\cluepause\\D03-C1-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "22f8d36780801fb8e0b5f4bed1e77be4c2b7acb19f294072f2679187451dced8",
+      "path": "D:\\story2video\\artifacts\\d03-20261226\\cluepause\\D03-C1-zh.srt"
+    }
+  }
+}

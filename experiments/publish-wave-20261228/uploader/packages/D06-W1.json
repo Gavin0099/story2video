@@ -1,0 +1,25 @@
+{
+  "episode_id": "D06-W1",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Does Ice Float on Water? #Shorts",
+  "title_zh_Hant": "冰為什麼會浮在水上？ #Shorts",
+  "description_en": "Why does ice float? Drop an ice cube into water, and it rises to the surface.\n\nWhy Does Ice Float on Water? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "冰為什麼會浮在水上？把冰塊放進水裡，它會浮到水面。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d06-20261226\\yt-upload\\whynest-D06-W1-ice-floats.mp4",
+  "sha256": "eb9151bfa878200059f09ae0f601c11a1079f2875e09f03c92748d11188c2244",
+  "subtitle_files": {
+    "en": {
+      "sha256": "09979e132e9ebb8fd98f115a15cf644bb436bce9da0a38ddc3effdfa3e486ba0",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D06-W1-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "5e28288be8db2918546bf264149e7633ef88787673859deec05fad6132932868",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D06-W1-zh.srt"
+    }
+  }
+}

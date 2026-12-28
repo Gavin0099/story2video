@@ -1,0 +1,25 @@
+{
+  "episode_id": "D05-C2",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Two Grapes, Two Glasses, One Mystery #Shorts",
+  "title_zh_Hant": "兩顆葡萄，為什麼一沉一浮？ #Shorts",
+  "description_en": "Identical grapes behave differently in two clear glasses. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "兩顆一樣的葡萄，在透明液體中表現不同。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d05-20261226\\yt-upload\\cluepause-D05-C2-floating-grape.mp4",
+  "sha256": "c80e0b07c11c4cbd60debb3c9c5fce42d9c9743b90e58c4fc85c69ed7f49effb",
+  "subtitle_files": {
+    "en": {
+      "sha256": "b4fcefe1d5f8595d19d41797ae20a6cba6b0a9b96a1ea723e6a158b7bde25133",
+      "path": "D:\\story2video\\artifacts\\d05-20261226\\cluepause\\D05-C2-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "27d98e09a278fb8935a1760663338a4fc46337d79fe3eb1c5624a8086946e33a",
+      "path": "D:\\story2video\\artifacts\\d05-20261226\\cluepause\\D05-C2-zh.srt"
+    }
+  }
+}

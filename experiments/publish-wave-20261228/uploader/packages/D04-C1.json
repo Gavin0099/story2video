@@ -1,0 +1,25 @@
+{
+  "episode_id": "D04-C1",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Two Iced Coffees, One Strange Difference #Shorts",
+  "title_zh_Hant": "兩杯一樣的冰咖啡，為什麼只有一杯的冰融光？ #Shorts",
+  "description_en": "Two identical iced coffees change in different ways. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "兩杯相同的冰咖啡，卻出現不同變化。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d04-20261226\\yt-upload\\cluepause-D04-C1-iced-coffee.mp4",
+  "sha256": "11019c77dbf9cd789abb3310d6fbcc46dd16bdeab8380a4822f254b0203067d3",
+  "subtitle_files": {
+    "en": {
+      "sha256": "501a67297a208eec65fd6e9d154911901385803a754e8121e97775264f64b446",
+      "path": "D:\\story2video\\artifacts\\d04-20261226\\cluepause\\D04-C1-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "077dcab59a1cf175adaab04f6095fff0eb483eb0669bd84f409e6453ea56dbc4",
+      "path": "D:\\story2video\\artifacts\\d04-20261226\\cluepause\\D04-C1-zh.srt"
+    }
+  }
+}

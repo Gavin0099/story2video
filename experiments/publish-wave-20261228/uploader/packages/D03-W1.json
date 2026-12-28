@@ -1,0 +1,25 @@
+{
+  "episode_id": "D03-W1",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Can You See the Moon During the Day? #Shorts",
+  "title_zh_Hant": "為什麼白天也看得到月亮？ #Shorts",
+  "description_en": "The Moon is right there in a bright blue sky. Why is it out in the daytime? The Moon does not make its own light. Its surface reflects sunlight toward our eyes.\n\nWhy Can You See the Moon During the Day? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "月亮就掛在明亮的藍天上。為什麼白天看得到它？月亮本身不發光；它的表面把陽光反射到我們眼中。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d03-20261226\\yt-upload\\whynest-D03-W1-daytime-moon.mp4",
+  "sha256": "bc10d574fd29d4eb73bfa988dd36e9120103698656093159302ac110706f7d74",
+  "subtitle_files": {
+    "en": {
+      "sha256": "4e60467152bb5ce7c1643856e50bf71de23ccb837507bba0e7186d2210086e72",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D03-W1-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "d4cce7864f732669edf8f428753c78cc8eeb8252dc5c1b1f57187cfedb7d5d22",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D03-W1-zh.srt"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "episode_id": "D04-W3",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "How Do Fireflies Glow Without Getting Hot? #Shorts",
+  "title_zh_Hant": "螢火蟲發光為什麼不會燙？ #Shorts",
+  "description_en": "How can a firefly glow without getting hot? Unlike an old-fashioned light bulb, a firefly does not need a red-hot filament to shine.\n\nHow Do Fireflies Glow Without Getting Hot? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "螢火蟲為什麼發光卻不會變燙？和傳統燈泡不同，螢火蟲不需要灼熱的燈絲也能發光。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d04-20261226\\yt-upload\\whynest-D04-W3-fireflies.mp4",
+  "sha256": "5b76d48a444f4290c36a1fa9d8a8f4c4f1dda4bf6c2353e261b578b1262e8c49",
+  "subtitle_files": {
+    "en": {
+      "sha256": "1ae38aed4ba3c8019659bdd5d74816f292d896deafa94d03a1e82f09fd09b155",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D04-W3-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "a9faca44b0a576d7349ae356ef1615e1e5544dff7d5bfdf6473c5a5eee724888",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D04-W3-zh.srt"
+    }
+  }
+}

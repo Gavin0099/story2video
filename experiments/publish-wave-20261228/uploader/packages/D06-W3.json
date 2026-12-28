@@ -1,0 +1,25 @@
+{
+  "episode_id": "D06-W3",
+  "revision": "v1",
+  "target_channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "Why Do Flamingos Stand on One Leg? #Shorts",
+  "title_zh_Hant": "紅鶴為什麼單腳站立？ #Shorts",
+  "description_en": "Why do flamingos stand on one leg? This balancing act looks tiring, but their bodies can support it surprisingly well.\n\nWhy Do Flamingos Stand on One Leg? | science explained\n#WhyNestLab #ScienceShorts #Shorts",
+  "description_zh_Hant": "紅鶴為什麼單腳站立？這種平衡姿勢看起來很累，但牠們的身體其實很擅長支撐。\n\n#WhyNestLab #ScienceShorts #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d06-20261226\\yt-upload\\whynest-D06-W3-flamingos-one-leg.mp4",
+  "sha256": "948d4cfeaadbd40b519553a24d958c6af32e4bf2a929b8f767e6e3d137838b0b",
+  "subtitle_files": {
+    "en": {
+      "sha256": "0617ee87f385a9b52d9c17e0c8eb4d58291f41e9bd1ad63d7429ac31638fe299",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D06-W3-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "832dd5010967c48b9ae5877a5655d7135b5cdeee54ca2c56b548688807773c25",
+      "path": "D:\\story2video\\artifacts\\publish-wave-20261228\\D06-W3-zh.srt"
+    }
+  }
+}

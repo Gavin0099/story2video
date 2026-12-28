@@ -1,0 +1,25 @@
+{
+  "episode_id": "D03-C3",
+  "revision": "v1",
+  "target_channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
+  "visibility": "private",
+  "source_language": "en-US",
+  "made_for_kids": false,
+  "ai_disclosure": true,
+  "title_en": "What Left a Dent in the Empty Chair? #Shorts",
+  "title_zh_Hant": "空椅子上的凹痕是誰留下的？ #Shorts",
+  "description_en": "A fresh dent appears on an empty chair. Pause before the reveal and comment your guess!\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "description_zh_Hant": "空椅子上突然出現一個凹痕。 暫停影片，留言猜猜真相！\n\n#CluePause #MysteryShorts #Riddle #Shorts",
+  "video_path": "D:\\story2video\\artifacts\\d03-20261226\\yt-upload\\cluepause-D03-C3-chair-dent.mp4",
+  "sha256": "aaf118963f7d5b1919e0de95714227197b6a43f24bd35f1e26248bcec61042b2",
+  "subtitle_files": {
+    "en": {
+      "sha256": "65174a8c159ae00a819088117f0d8f925fe9ff323944873c084351fc4fd9a1a0",
+      "path": "D:\\story2video\\artifacts\\d03-20261226\\cluepause\\D03-C3-en.srt"
+    },
+    "zh-Hant": {
+      "sha256": "7e7b5854d08a230c0a897d3a11b5afa4f299047ff781c88c4dca657d3a83957b",
+      "path": "D:\\story2video\\artifacts\\d03-20261226\\cluepause\\D03-C3-zh.srt"
+    }
+  }
+}
