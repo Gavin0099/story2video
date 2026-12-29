@@ -37,24 +37,39 @@
   },
   {
     "episode_id": "D04-W1",
-    "status": "uploaded_private",
+    "status": "deleted",
     "video_id": "Eu6-vJxO1qI",
     "channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
-    "visibility": "private",
+    "visibility": "deleted",
     "uploaded_file_sha256": "39e0083b6a341b882fa66316f24359de62d37fbbf896a030cb5b103ceef1a87e",
     "source_file_sha256": "fb72762a297f92c25d543010af4b0ac7d129ed030dd4cc9ac8af6dc74563a29b",
-    "verified_at": "2026-12-29T10:45:24+08:00"
+    "verified_at": "2026-12-29T10:45:24+08:00",
+    "deleted_at": "2026-12-29T16:47:25+08:00",
+    "deleted_by": "agent, owner-authorized"
   },
   {
     "episode_id": "D04-W1",
     "revision": "v5",
-    "status": "uploaded_private",
+    "status": "deleted",
     "video_id": "xyU_evc1AFA",
     "channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
-    "visibility": "private",
+    "visibility": "deleted",
     "uploaded_file_sha256": "9cef3488c395b1763060cea3cd66129c392910f8547d106e8fe8425756924ad1",
     "source_file_sha256": "fae9d5b7f284b56cddd6437c7589e6aa25db058a15cb0060cab20ee9a51a2fcd",
-    "verified_at": "2026-12-29T14:58:53+08:00"
+    "verified_at": "2026-12-29T14:58:53+08:00",
+    "deleted_at": "2026-12-29T16:47:25+08:00",
+    "deleted_by": "agent, owner-authorized"
+  },
+  {
+    "episode_id": "D04-W1",
+    "revision": "v6",
+    "status": "uploaded_private",
+    "video_id": "UW_gd2xOknw",
+    "channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
+    "visibility": "private",
+    "uploaded_file_sha256": "f2b00bc53f4ce57354b97cc0a92faaafe4690d34550a4c8cc1acb38d7b08a739",
+    "source_file_sha256": "f76618f160876d1724d8b37a3148fc4c332f0e873547e8048f04a7f69446ce73",
+    "verified_at": "2026-12-29T16:40:19+08:00"
   },
   {
     "episode_id": "D04-W2",
