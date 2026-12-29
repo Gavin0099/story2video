@@ -47,13 +47,15 @@
   },
   {
     "episode_id": "D04-W2",
-    "status": "uploaded_private",
+    "status": "published",
     "video_id": "LRFgM8y-rGY",
     "channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
-    "visibility": "private",
+    "visibility": "public",
     "uploaded_file_sha256": "331d570021464c8ea99d9823b0d85962974747f4c75149ff0c547d27b24e87d1",
     "source_file_sha256": "24019ed94647fcedbe597c1daac45566be0f1e7180e8b3636576c024ca1891a2",
-    "verified_at": "2026-12-29T10:45:24+08:00"
+    "verified_at": "2026-12-29T10:50:58+08:00",
+    "published_at": "2026-12-29T10:50:36+08:00",
+    "published_by": "agent, owner-authorized"
   },
   {
     "episode_id": "D04-W3",
