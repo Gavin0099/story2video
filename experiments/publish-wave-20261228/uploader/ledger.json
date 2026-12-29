@@ -98,23 +98,27 @@
   {
     "episode_id": "D05-W1",
     "revision": "hookB",
-    "status": "uploaded_private",
+    "status": "published",
     "video_id": "7BG2hC38ozU",
     "channel_id": "UCJpx-XFeS91Vd26QokWAWOw",
-    "visibility": "private",
+    "visibility": "public",
     "uploaded_file_sha256": "a1982d012398e59b1ea2db440ac09023bc3cb816844c03fdf9f66d92438ab06d",
     "source_file_sha256": "31d3558b0a32c5fadd0af0722aac3877718656c461b8e45a6b88148f81d8d872",
-    "verified_at": "2026-12-29T18:07:51+08:00"
+    "verified_at": "2026-12-29T18:54:50+08:00",
+    "published_at": "2026-12-29T18:50:57+08:00",
+    "published_by": "agent, owner-authorized"
   },
   {
     "episode_id": "D05-C2",
     "revision": "hookB",
-    "status": "uploaded_private",
+    "status": "published",
     "video_id": "BYg9UyPU9fU",
     "channel_id": "UCG_nXXBzgg54w2zhkZ33Row",
-    "visibility": "private",
+    "visibility": "public",
     "uploaded_file_sha256": "4dcfb4f62479b49d264250f3c856750116acb2218838fb8994a02c620421f414",
     "source_file_sha256": "4dcfb4f62479b49d264250f3c856750116acb2218838fb8994a02c620421f414",
-    "verified_at": "2026-12-29T18:07:51+08:00"
+    "verified_at": "2026-12-29T18:54:50+08:00",
+    "published_at": "2026-12-29T18:53:04+08:00",
+    "published_by": "agent, owner-authorized"
   }
 ]
